@@ -23,6 +23,14 @@ npm run preview  # Preview production build locally
 - Published with **GitHub Pages** at <https://cv.igorp.com>: a push to `main` builds the site with GitHub Actions and deploys it.
 - The site is plain static HTML, so it can also be mirrored on a local server as a backup.
 
+## Analytics
+
+- **Cloudflare Web Analytics** only: cookieless page-view statistics, no consent banner needed. The beacon is in
+  `src/layouts/BaseLayout.astro` (site `cv.igorp.com`, Cloudflare dashboard -> Web Analytics). The DNS record of
+  `cv.igorp.com` is DNS-only (GitHub Pages), so Cloudflare cannot inject the beacon automatically.
+- Search traffic: Google Search Console domain property `igorp.com`.
+- No Google Analytics and no session recordings on this site.
+
 ## Learn More
 
 - [Astro Documentation](https://docs.astro.build)
