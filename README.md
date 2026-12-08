@@ -30,6 +30,7 @@ npm run preview  # Preview production build locally
   `cv.igorp.com` is DNS-only (GitHub Pages), so Cloudflare cannot inject the beacon automatically.
 - Search traffic: Google Search Console domain property `igorp.com`.
 - No Google Analytics and no session recordings on this site.
+- robots.txt and a static sitemap.xml are in `public/`; the sitemap is submitted in Google Search Console (domain property `igorp.com`).
 
 ## Learn More
 
