@@ -1,6 +1,6 @@
 # personal-cv-web
 
-[![Astro](https://img.shields.io/badge/astro-5.x-purple.svg)](https://astro.build)
+[![Astro](https://img.shields.io/badge/astro-7.x-purple.svg)](https://astro.build)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](./LICENSE)
 
 **Personal website — Astro static site.**
@@ -10,6 +10,8 @@
 `personal-cv-web` is a statically-generated personal website built with [Astro](https://astro.build). Personal CV / landing page of Igor Pankin.
 
 ## Quick Start
+
+Node.js 22.23.4 or later is necessary (Astro 7; see `engines` in `package.json`).
 
 ```bash
 npm install
